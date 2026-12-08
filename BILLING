@@ -646,5 +646,5 @@
     // FIXED UPI QR CODE IMAGE LINK
     // Replace the URL below with your exact UPI QR image link to fix it forever
     // =========================================================================
-    const FIXED_QR_IMAGE_URL = "https://api.qrserver.com/v1/create-qr-code/?size=160x160&data=upi://pay?pa=8669630305@upi&pn=Yashshree%20Enterprises";
+    const FIXED_QR_IMAGE_URL = "https://github.com/Growftofficial/yashshreeenterprises/blob/main/Brown%20Pink%20Bold%20Bright%20Pet%20Store%20Logo.png?raw=true";
 // ... existing code ... -->
